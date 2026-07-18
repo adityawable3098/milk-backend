@@ -7,6 +7,11 @@ import com.milk.entity.User;
 
 @Repository
 public interface UserRepository extends JpaRepository<User, Integer> {
-    boolean existsByUsername(String username);
-    User findByUsername(String username);
+
+    // Check if mobile already exists
+    boolean existsByMobile(String mobile);
+
+    // Find user by mobile (for login)
+    User findByMobile(String mobile);
+
 }
