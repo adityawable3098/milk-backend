@@ -12,7 +12,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/farmers")
-@CrossOrigin(origins = "*")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://milk-frontend-chi.vercel.app"
+	})
 public class FarmerController {
 
     private final FarmerService farmerService;

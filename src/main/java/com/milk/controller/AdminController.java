@@ -11,7 +11,10 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/admin")
-@CrossOrigin("*")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://milk-frontend-chi.vercel.app"
+	})
 public class AdminController {
 
     @Autowired

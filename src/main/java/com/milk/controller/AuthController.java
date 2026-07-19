@@ -12,7 +12,10 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/auth")
-@CrossOrigin("*")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://milk-frontend-chi.vercel.app"
+	})
 public class AuthController {
 
     @Autowired

@@ -23,7 +23,10 @@ class DashboardSummary {
 
 @RestController
 @RequestMapping("/api/dashboard")
-@CrossOrigin(origins = "http://localhost:5173")  // your Vite frontend
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://milk-frontend-chi.vercel.app"
+	})
 public class DashboardController {
 
     @Autowired
